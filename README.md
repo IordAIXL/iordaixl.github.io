@@ -10,6 +10,10 @@ My personal site. I'm a Texas A&M business student, and I help local businesses 
 - Three pages behind the logo on the home screen: Consulting, Projects and Background.
 - It prints to a one-page résumé (Ctrl/Cmd + P).
 
+## How it's published
+
+GitHub Pages serves the `main` branch from the repo root. Push a new `index.html` to `main` and the live site updates.
+
 ## Run it locally
 
 Open `index.html` in a browser.
