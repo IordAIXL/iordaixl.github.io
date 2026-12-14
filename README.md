@@ -6,7 +6,8 @@ My personal site. I'm a Texas A&M business student, and I help local businesses 
 
 ## What's here
 
-- `index.html` is the whole site: one self-contained file, no build step. Fonts load from Google Fonts; everything else is inline.
+- `index.html` is the whole site: one self-contained file, no build step. Fonts and images are inline, so the page loads nothing from other servers.
+- `og.png` is the picture shown when the link is shared. `404.html` is the page for a wrong address.
 - Three pages behind the logo on the home screen: Consulting, Projects and Background.
 - It prints to a one-page résumé (Ctrl/Cmd + P).
 
